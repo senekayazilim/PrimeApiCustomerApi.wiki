@@ -112,7 +112,7 @@ CAdES Response (SignStepOneCadesCoreResult)
 }
 ```
 
-PAdES Request (SignStepOnePadesCore)
+PAdES Request (SignStepOnePadesCoreRequest)
 
 ```Json
 {
@@ -271,7 +271,98 @@ PAdES Request (SignStepOnePadesCore)
 }
 ```
 
+PAdES Response (SignStepOnePadesCoreResult)
 
+```Json
+{
+    // e-İmza aracına iletilecek, e-imza state'idir.
+    "State" : "", 
+
+    //Mevcut e-imza işlemine ait ID değeridir. e-İmza aracına iletilir.
+    "KeyAdı" : "",
+
+    //Mevcut e-imza işlemine ait KeySecret değeridir. e-İmza aracına iletilir.
+    "KeySecret":"",
+}
+
+```
+
+
+
+PAdES isteği oluşturulurken VerificationInfo, SignatureWidgetInfo ve QrCodeInfo alanları isteğe bağlıdır. İstek oluşturulurken gönderilmesi zorunlu değildir.
+
+Büyük dosyaların SignStepOnePadesCore metoduna json içerisinde gönderilmesi mümkün değildir.
+Bu nedenle, büyük dosyalar imzalanmak istendiğinde, önce SignStepOneUploadFile metodu ile dosya sunucuya yüklenir.
+Yükleme başarılı ise SignStepOnePadesCore metodu ile işleme devam edilir. Burada önemli olan, her iki metod için de aynı operationId değerini kullanmak gerekir
+Bu şekilde bir kullanım yapılması durumunda, SignStepOnePadesCoreRequest objesindeki FileData parametresi boş byte array olarak gönderilmelidir.
+
+SignStepOneUploadFile metoduna multipart body olarak yüklenmek istenilen belge gönderilmelidir.
+
+### Cades ya da Pades İmza İşlemi Son Adımı
+
+Oluşturulacak istekler sunucu katmanında imzalama için son adımdır. CAdES ve PAdES için oluşturulacak isteklerdeki parametlereler aşağıdaki gibidir.
+
+CAdES Request (SignStepThreeCadesCoreRequest)
+
+
+```Json
+{
+    // e-İmza aracı tarafından imzalanmış veri
+    "SignedData" : "", 
+
+    //Mevcut e-imza işlemine ait ID değeridir. e-İmza aracına iletilir.
+    "KeyAdı" : "",
+
+    //Mevcut e-imza işlemine ait KeySecret değeridir. e-İmza aracına iletilir.
+    "KeySecret":"",
+
+    // Her bir istek için tekil bir GUID değeri verilmelidir. Bu değer aynı e-imza işlemi ile ilgili olarak daha sonraki metodlarda kullanılır.
+    "OperationId": "5ee45c97-5e62-4394-9dc9-fa7b70443c86"
+}
+
+```
+
+CAdES Result (SignStepThreeCadesCoreResult)
+
+```Json
+{
+    // İşlemin başarıyla tamamlanıp tamamlanmadığını gösterir 
+    "IsSuccess" : true, 
+}
+
+```
+
+PAdES Request (SignStepThreePadesCoreRequest)
+
+```Json
+{
+    // e-İmza aracı tarafından imzalanmış veri
+    "SignedData" : "", 
+
+    //Mevcut e-imza işlemine ait ID değeridir. e-İmza aracına iletilir.
+    "KeyAdı" : "",
+
+    //Mevcut e-imza işlemine ait KeySecret değeridir. e-İmza aracına iletilir.
+    "KeySecret":"",
+
+    // Her bir istek için tekil bir GUID değeri verilmelidir. Bu değer aynı e-imza işlemi ile ilgili olarak daha sonraki metodlarda kullanılır.
+    "OperationId": "5ee45c97-5e62-4394-9dc9-fa7b70443c86",
+
+    // İmza işlemi sonrası imzanın LTV'ye upgrade edilip edilmeyeceğini belirler. Belgede N imza olacaksa, 1, 2, 3 ... , N-1 inci imzalar için True, sadece son imza için False gönderilmelidir.
+    "DontUpgradeToLtv":true,
+}
+
+```
+
+PAdES Response (SignStepThreePadesCoreResult)
+
+```Json
+{
+    // İşlemin başarıyla tamamlanıp tamamlanmadığını gösterir. 
+    "IsSuccess" : true, 
+}
+
+```
 
 
 
