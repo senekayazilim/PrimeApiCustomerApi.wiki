@@ -67,7 +67,7 @@ Response
 ``` -->
 ### Cades ya da Pades İmza İşlemi İlk Adımı
 
-İmzalama işlemine başlanacak ilk adımdır. Cades ya da Pades formatta imzalama yapılabilmek için gerekli parametreler ve metot isimleri aşağıdaki gibidir. Oluşacak istekler imza türlerine göre değişiklik gösterir. 
+PrimeApi ile imzalama işlemine başlanacak ilk adımdır. Cades ya da Pades formatta imzalama yapılabilmek için gerekli parametreler ve metot isimleri aşağıdaki gibidir. Oluşacak istekler imza türlerine göre değişiklik gösterir. 
 
 
 CAdES Request (SignStepOneCadesCoreRequest)
@@ -81,10 +81,10 @@ CAdES Request (SignStepOneCadesCoreRequest)
     "DisplayLanguage": "en", 
 
     // Son kullanıcı bilgisayarında bulunana e-İmza Aracı vasıtasıyla alınan, e-imza atarken kullanılacak sertifikadır
-    "cerBytes": "", 
+    "CerBytes": "", 
 
     // İmzalanacak dosyadır
-    "FileData": "", 
+    "FileData": [],
 
     // Dosya üzerinde kaçıncı imza olduğu bilgisidir. Dosya üzerinde hiç imza yok ise 0 değeri atanır.
     "SignatureIndex": 0, 
@@ -121,7 +121,7 @@ PAdES Request (SignStepOnePadesCoreRequest)
         "CerBytes": "Base64EncodedCertificateData",
 
         // İmzalanacak dosyadır
-        "FileData": "Base64EncodedFileData",
+        "FileData": [],
 
         // Son kullanıcının geolocation bilgisidir. API bu alanı şimdilik kullanmamaktadır. Bu nedenle null olarak atanabilir.
         "Coordinates": "",
@@ -309,7 +309,7 @@ SignStepOneUploadFile metoduna multipart body olarak yüklenmek istenilen belge 
 
 ### Cades ya da Pades İmza İşlemi Son Adımı
 
-Oluşturulacak istekler sunucu katmanında imzalama için son adımdır. CAdES ve PAdES için oluşturulacak isteklerdeki parametlereler aşağıdaki gibidir.
+PrimeApi ile sunucu katmanında imzalama için son adımdır. CAdES ve PAdES için oluşturulacak isteklerdeki metot isimleri ve parametler aşağıdaki gibidir.
 
 CAdES Request (SignStepThreeCadesCoreRequest)
 
@@ -501,7 +501,7 @@ PAdES Mobile Sign Response (SignStepOneCoreInternalForPadesMobileResult)
 
 ### İmzalı Dokumanların İndirilmesi
 
-İmzalama işlemleri tamamlandığında imzalanmış dokumanları indirmeniz gerekmektedir. Bu işlemi yapacağınız metot ve parametreler aşağıdaki gibidir.
+PrimeApi ile imzalanmış dokumanları indirebilirsiniz. Bu işlemi yapacağınız metot ve parametreler aşağıdaki gibidir.
 
 Download File Request (DownloadSignedFileCoreRequest)
 
@@ -751,6 +751,8 @@ UpgradePades Response (UpgradePadesCoreResult)
 
 ```
 
+### Son Bilgilendirme
+Yapılacak olan tüm geliştirmeler için GitHub üzerinden örnek projeler ile yardımcı doküman sağlanacaktır bu nedenle PrimeApi ile uygulamanıza 1 gün gibi kısa bir sürede elektronik imza özelliği kazandırmış olacaksınız.
 
 
 
