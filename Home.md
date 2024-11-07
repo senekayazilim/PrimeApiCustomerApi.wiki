@@ -74,7 +74,7 @@ CAdES Request (SignStepOneCadesCoreRequest)
 
 ```Json
 {
-    // Guid.NewGuid().ToString().Replace("-", "").Substring(0, 21), formatında bir Guid
+    /// Guid.NewGuid().ToString().Replace("-", "").Substring(0, 21), formatında bir Guid
     "RequestId": "d8aaba7f4928-44ee-827", 
 
     // Dönen hata mesajlarının hangi dilde dönmesi gerektiğini belirtir, olası değerler en ve tr'dir.   
