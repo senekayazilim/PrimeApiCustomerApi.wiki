@@ -138,140 +138,141 @@ PAdES Request (SignStepOnePadesCoreRequest)
         // İmzalanacak doküman üzerinde eklenecek cümleyle ilgili bilgileri içerir
         "VerificationInfo": {
 
-        // Doğrulama cümlesidir. Yeni satır için \r\n değeri girilebilir.
-        // Örnek: "Satır 1\r\nSatır2"
-        "Text": "Satır 1\r\nSatır 2",
+                // Doğrulama cümlesidir. Yeni satır için \r\n değeri girilebilir.
+                // Örnek: "Satır 1\r\nSatır2"
+                "Text": "Satır 1\r\nSatır 2",
 
-        // İmzalama cümlesi kutusunun sayfa genişliğine oranıdır.
-        // Örneğin, sayfa genişliği 1000 olan bir sayfa için 0.8 değeri 800 genişlik oluşturur.
-        "Width": 0.8,
+                // İmzalama cümlesi kutusunun sayfa genişliğine oranıdır.
+                // Örneğin, sayfa genişliği 1000 olan bir sayfa için 0.8 değeri 800 genişlik oluşturur.
+                "Width": 0.8,
 
-        // İmzalama cümlesi kutusunun sayfa yüksekliğine oranıdır.
-        // Örneğin, sayfa yüksekliği 1000 olan bir sayfa için 0.1 değeri 100 yükseklik oluşturur.
-        "Height": 0.1,
+                // İmzalama cümlesi kutusunun sayfa yüksekliğine oranıdır.
+                // Örneğin, sayfa yüksekliği 1000 olan bir sayfa için 0.1 değeri 100 yükseklik oluşturur.
+                "Height": 0.1,
 
-        // İmzalama cümlesi kutusunun sayfanın solundan olan uzaklığıdır.
-        // Sayfa genişliği 1000 olan bir sayfa için 0.1 değeri 100 uzaklık oluşturur.
-        // Left ve Right aynı anda kullanılmamalıdır; sadece biri kullanılmalıdır.
-        "Left": 0.1,
+                // İmzalama cümlesi kutusunun sayfanın solundan olan uzaklığıdır.
+                // Sayfa genişliği 1000 olan bir sayfa için 0.1 değeri 100 uzaklık oluşturur.
+                // Left ve Right aynı anda kullanılmamalıdır; sadece biri kullanılmalıdır.
+                "Left": 0.1,
 
-        // İmzalama cümlesi kutusunun sayfanın sağından olan uzaklığıdır.
-        // Left ve Right aynı anda kullanılmamalıdır; sadece biri kullanılmalıdır.
-        // Örneğin, sağa dayalı olarak kullanmak için bu alanı doldurabilirsiniz.
-        "Right": null,
+                // İmzalama cümlesi kutusunun sayfanın sağından olan uzaklığıdır.
+                // Left ve Right aynı anda kullanılmamalıdır; sadece biri kullanılmalıdır.
+                // Örneğin, sağa dayalı olarak kullanmak için bu alanı doldurabilirsiniz.
+                "Right": null,
 
-        // İmzalama cümlesi kutusunun sayfanın üstünden olan uzaklığıdır.
-        // Sayfa yüksekliği 1000 olan bir sayfa için 0.1 değeri 100 uzaklık oluşturur.
-        // Top ve Bottom aynı anda kullanılmamalıdır; sadece biri kullanılmalıdır.
-        "Top": 0.1,
+                // İmzalama cümlesi kutusunun sayfanın üstünden olan uzaklığıdır.
+                // Sayfa yüksekliği 1000 olan bir sayfa için 0.1 değeri 100 uzaklık oluşturur.
+                // Top ve Bottom aynı anda kullanılmamalıdır; sadece biri kullanılmalıdır.
+                "Top": 0.1,
 
-        // İmzalama cümlesi kutusunun sayfanın altından olan uzaklığıdır.
-        // Top ve Bottom aynı anda kullanılmamalıdır; sadece biri kullanılmalıdır.
-        "Bottom": null,
+                // İmzalama cümlesi kutusunun sayfanın altından olan uzaklığıdır.
+                // Top ve Bottom aynı anda kullanılmamalıdır; sadece biri kullanılmalıdır.
+                "Bottom": null,
 
-        // İmzalama cümlesi kutusunun lokasyonu için hangi parametrelerin kullanılması gerektiğini belirtir.
-        // Örnekler: "left top", "right top"
-        "TransformOrigin": "left top"
-    },
+                // İmzalama cümlesi kutusunun lokasyonu için hangi parametrelerin kullanılması gerektiğini belirtir.
+                // Örnekler: "left top", "right top"
+                "TransformOrigin": "left top"
+        },
 
-    // İmzalanacak doküman üzerinde eklenecek QRCode ilgili bilgileri içerir
-    "QrCodeInfo": {
+        // İmzalanacak doküman üzerinde eklenecek QRCode ilgili bilgileri içerir
+        "QrCodeInfo": {
 
-        // QR kod içinde yazacak URL bilgisidir
-        "Text": "https://example.com",
+                // QR kod içinde yazacak URL bilgisidir
+                "Text": "https://example.com",
 
-        // Karekodun genişliğinin sayfa genişliğine oranıdır.
-        // Örneğin, sayfa genişliği 1000 olan bir sayfa için 0.8 değeri 800 genişlik oluşturur.
-        // Karekodun genişliği ve yüksekliği eşittir.
-        "Width": 0.2,
+                // Karekodun genişliğinin sayfa genişliğine oranıdır.
+                // Örneğin, sayfa genişliği 1000 olan bir sayfa için 0.8 değeri 800 genişlik oluşturur.
+                // Karekodun genişliği ve yüksekliği eşittir.
+                "Width": 0.2,
 
-        // Karekodun sayfanın solundan olan uzaklığıdır.
-        // Örneğin, sayfa genişliği 1000 olan bir sayfa için 0.1 değeri 100 uzaklık oluşturur.
-        // Left ve Right aynı anda kullanılmamalıdır; sadece biri kullanılmalıdır.
-        "Left": 0.1,
+                // Karekodun sayfanın solundan olan uzaklığıdır.
+                // Örneğin, sayfa genişliği 1000 olan bir sayfa için 0.1 değeri 100 uzaklık oluşturur.
+                // Left ve Right aynı anda kullanılmamalıdır; sadece biri kullanılmalıdır.
+                "Left": 0.1,
 
-        // Karekodun sayfanın sağından olan uzaklığıdır.
-        // Left ve Right aynı anda kullanılmamalıdır; sadece biri kullanılmalıdır.
-        // Örneğin, sağa dayalı olarak kullanmak için bu alanı doldurabilirsiniz.
-        "Right": null,
+                // Karekodun sayfanın sağından olan uzaklığıdır.
+                // Left ve Right aynı anda kullanılmamalıdır; sadece biri kullanılmalıdır.
+                // Örneğin, sağa dayalı olarak kullanmak için bu alanı doldurabilirsiniz.
+                "Right": null,
 
-        // Karekodun sayfanın üstünden olan uzaklığıdır.
-        // Örneğin, sayfa yüksekliği 1000 olan bir sayfa için 0.1 değeri 100 uzaklık oluşturur.
-        // Top ve Bottom aynı anda kullanılmamalıdır; sadece biri kullanılmalıdır.
-        "Top": 0.1,
+                // Karekodun sayfanın üstünden olan uzaklığıdır.
+                // Örneğin, sayfa yüksekliği 1000 olan bir sayfa için 0.1 değeri 100 uzaklık oluşturur.
+                // Top ve Bottom aynı anda kullanılmamalıdır; sadece biri kullanılmalıdır.
+                "Top": 0.1,
 
-        // Karekodun sayfanın altından olan uzaklığıdır.
-        // Top ve Bottom aynı anda kullanılmamalıdır; sadece biri kullanılmalıdır.
-        "Bottom": null,
+                // Karekodun sayfanın altından olan uzaklığıdır.
+                // Top ve Bottom aynı anda kullanılmamalıdır; sadece biri kullanılmalıdır.
+                "Bottom": null,
 
-        // Karekodun lokasyonu için hangi parametrelerin kullanılması gerektiğini belirtir.
-        // Örnekler: "left top", "right top"
-        "TransformOrigin": "left top"
+                // Karekodun lokasyonu için hangi parametrelerin kullanılması gerektiğini belirtir.
+                // Örnekler: "left top", "right top"
+                "TransformOrigin": "left top"
         },
 
         // Sayfa üzerine eklenecek imza görseli bilgisidir
         "SignatureWidgetInfo": {
 
-            // İmzanın pixel olarak genişliğidir
-            "Width": 150.0,
+                    // İmzanın pixel olarak genişliğidir
+                    "Width": 150.0,
 
-            // İmzanın pixel olarak yüksekliğidir
-            "Height": 75.0,
+                    // İmzanın pixel olarak yüksekliğidir
+                    "Height": 75.0,
 
-            // İmzanın sayfanın solundan olan uzaklığıdır. Left ve Right aynı anda kullanılmamalıdır.
-            // Örneğin, sayfa genişliği 1000 olan bir sayfa için 0.1 değeri 100 uzaklık oluşturur.
-            "Left": 0.1,
+                    // İmzanın sayfanın solundan olan uzaklığıdır. Left ve Right aynı anda kullanılmamalıdır.
+                    // Örneğin, sayfa genişliği 1000 olan bir sayfa için 0.1 değeri 100 uzaklık oluşturur.
+                    "Left": 0.1,
 
-            // İmzanın sayfanın sağından olan uzaklığıdır. Left ve Right aynı anda kullanılmamalıdır.
-                // Örneğin, sağa dayalı olarak kullanmak için bu alanı doldurabilirsiniz.
-            "Right": null,
+                    // İmzanın sayfanın sağından olan uzaklığıdır. Left ve Right aynı anda kullanılmamalıdır.
+                        // Örneğin, sağa dayalı olarak kullanmak için bu alanı doldurabilirsiniz.
+                    "Right": null,
 
-            // İmzanın sayfanın üstünden olan uzaklığıdır. Top ve Bottom aynı anda kullanılmamalıdır.
-            // Örneğin, sayfa yüksekliği 1000 olan bir sayfa için 0.1 değeri 100 uzaklık oluşturur.
-         "Top": 0.1,
+                    // İmzanın sayfanın üstünden olan uzaklığıdır. Top ve Bottom aynı anda kullanılmamalıdır.
+                    // Örneğin, sayfa yüksekliği 1000 olan bir sayfa için 0.1 değeri 100 uzaklık oluşturur.
+                    "Top": 0.1,
 
-            // İmzanın sayfanın altından olan uzaklığıdır. Top ve Bottom aynı anda kullanılmamalıdır.
-            "Bottom": null,
+                    // İmzanın sayfanın altından olan uzaklığıdır. Top ve Bottom aynı anda kullanılmamalıdır.
+                    "Bottom": null,
 
-            // İmzanın lokasyonu için hangi parametrelerin kullanılması gerektiğini belirtir.
-            // Örnekler: "left top", "right top"
-            "TransformOrigin": "left top",
+                    // İmzanın lokasyonu için hangi parametrelerin kullanılması gerektiğini belirtir.
+                    // Örnekler: "left top", "right top"
+                    "TransformOrigin": "left top",
 
-            // İmza görselinde arka plan olarak kullanılacak imajın datasıdır (Base64 olarak kodlanmış JPG formatında).
-            "ImageBytes": "Base64EncodedImageData",
+                    // İmza görselinde arka plan olarak kullanılacak imajın datasıdır (Base64 olarak kodlanmış JPG formatında).
+                    "ImageBytes": "Base64EncodedImageData",
 
-            // İmza görselinin hangi sayfalara yerleştirileceği bilgisidir. 0’dan başlar.
-         "PagesToPlaceOn": [0, 2, 4],
+                    // İmza görselinin hangi sayfalara yerleştirileceği bilgisidir. 0’dan başlar.
+                    "PagesToPlaceOn": [0, 2, 4],
 
-            // İmza görseli içerisinde yazılacak ifadelerdir.
-            "Lines": {
-           // Satır içerisinde yazacak ifadedir
-            "Text": "Örnek İfade",
+                    // İmza görseli içerisinde yazılacak ifadelerdir.
+                    "Lines": {
 
-            // Satırın sol marjinidir (piksel olarak)
-            "LeftMargin": 10,
+                     // Satır içerisinde yazacak ifadedir
+                    "Text": "Örnek İfade",
 
-            // Satırın üst marjinidir (piksel olarak)
-            "TopMargin": 5,
+                    // Satırın sol marjinidir (piksel olarak)
+                    "LeftMargin": 10,
 
-            // Satırın alt marjinidir (piksel olarak)
-            "BottomMargin": 5,
+                    // Satırın üst marjinidir (piksel olarak)
+                    "TopMargin": 5,
 
-            // Satırın sağ marjinidir (piksel olarak)
-            "RightMargin": 10,
+                    // Satırın alt marjinidir (piksel olarak)
+                    "BottomMargin": 5,
 
-            // Satırın hangi font ile yazılacağını belirtir; örneğin, Arial veya Tahoma gibi
-            "FontName": "Arial",
+                    // Satırın sağ marjinidir (piksel olarak)
+                    "RightMargin": 10,
 
-            // Satırın hangi font büyüklüğü ile yazılacağını belirtir
-            "FontSize": 12.0,
+                    // Satırın hangi font ile yazılacağını belirtir; örneğin, Arial veya Tahoma gibi
+                    "FontName": "Arial",
 
-            // Satırın hangi font tipi ile yazılacağını belirtir. Örnekler: Regular, Bold, Italic, Underline, Strikeout
-            "FontStyle": "Bold",
+                    // Satırın hangi font büyüklüğü ile yazılacağını belirtir
+                    "FontSize": 12.0,
 
-            // Satırın hangi renkle yazılacağını belirtir (HTML renk kodu olarak). Örnek: #FF00FF
-            "ColorHtml": "#FF00FF"
-            }
+                    // Satırın hangi font tipi ile yazılacağını belirtir. Örnekler: Regular, Bold, Italic, Underline, Strikeout
+                    "FontStyle": "Bold",
+
+                    // Satırın hangi renkle yazılacağını belirtir (HTML renk kodu olarak). Örnek: #FF00FF
+                    "ColorHtml": "#FF00FF"
+                  }
         }
     }   
 }
@@ -296,6 +297,8 @@ PAdES Response (SignStepOnePadesCoreResult)
 
 
 PAdES isteği oluşturulurken VerificationInfo, SignatureWidgetInfo ve QrCodeInfo alanları isteğe bağlıdır. İstek oluşturulurken gönderilmesi zorunlu değildir.
+
+### Sunucuya Dosya Yükleme
 
 Büyük dosyaların SignStepOnePadesCore metoduna json içerisinde gönderilmesi mümkün değildir.
 Bu nedenle, büyük dosyalar imzalanmak istendiğinde, önce SignStepOneUploadFile metodu ile dosya sunucuya yüklenir.
@@ -565,8 +568,192 @@ ConvertToPdf Response (ConvertToPdfCoreResult)
    
     // Dönüştürülen dosya verisidir
     "FileData": []
-    
+
 }
 
 ```
+
+### PDF Dosyasına QR eklenmesi
+
+PrimeApi ile bir PDF dosyasına doğrulama cümlesi ve karekod basabilirsiniz. Bu işlemi yapmak için gerekli metot ve parametreler aşağıdaki gibidir.
+
+AddLayer Request (AddLayersCoreRequest)
+
+```Json
+{
+    // Her bir istek için tekil bir GUID değeri verilmelidir. Bu değer aynı e-imza işlemi ile ilgili olarak daha sonraki metodlarda kullanılır.
+    "OperationId": "5ee45c97-5e62-4394-9dc9-fa7b70443c86", 
+
+    // Guid.NewGuid().ToString().Replace("-", "").Substring(0, 21), formatında bir Guid
+    "RequestId": "d8aaba7f4928-44ee-827", 
+
+    // Dönen hata mesajlarının hangi dilde dönmesi gerektiğini belirtir, olası değerler en ve tr'dir.   
+    "DisplayLanguage": "en", 
+
+    // Üzerine layer eklenecek dosya verisidir
+    "FileData": [], 
+
+    // Üzerine layer eklenecek dosya adıdır
+    "FileName": "", 
+
+    // Doküman üzerinde eklenecek QRCode ilgili bilgileri içerir
+    "QrCodeInfo": {
+
+                // QR kod içinde yazacak URL bilgisidir
+                "Text": "https://example.com",
+
+                // Karekodun genişliğinin sayfa genişliğine oranıdır.
+                // Örneğin, sayfa genişliği 1000 olan bir sayfa için 0.8 değeri 800 genişlik oluşturur.
+                // Karekodun genişliği ve yüksekliği eşittir.
+                "Width": 0.2,
+
+                // Karekodun sayfanın solundan olan uzaklığıdır.
+                // Örneğin, sayfa genişliği 1000 olan bir sayfa için 0.1 değeri 100 uzaklık oluşturur.
+                // Left ve Right aynı anda kullanılmamalıdır; sadece biri kullanılmalıdır.
+                "Left": 0.1,
+
+                // Karekodun sayfanın sağından olan uzaklığıdır.
+                // Left ve Right aynı anda kullanılmamalıdır; sadece biri kullanılmalıdır.
+                // Örneğin, sağa dayalı olarak kullanmak için bu alanı doldurabilirsiniz.
+                "Right": null,
+
+                // Karekodun sayfanın üstünden olan uzaklığıdır.
+                // Örneğin, sayfa yüksekliği 1000 olan bir sayfa için 0.1 değeri 100 uzaklık oluşturur.
+                // Top ve Bottom aynı anda kullanılmamalıdır; sadece biri kullanılmalıdır.
+                "Top": 0.1,
+
+                // Karekodun sayfanın altından olan uzaklığıdır.
+                // Top ve Bottom aynı anda kullanılmamalıdır; sadece biri kullanılmalıdır.
+                "Bottom": null,
+
+                // Karekodun lokasyonu için hangi parametrelerin kullanılması gerektiğini belirtir.
+                // Örnekler: "left top", "right top"
+                "TransformOrigin": "left top"
+        },
+
+    // İmzalanacak doküman üzerinde eklenecek cümleyle ilgili bilgileri içerir
+    "VerificationInfo": {
+
+                // Doğrulama cümlesidir. Yeni satır için \r\n değeri girilebilir.
+                // Örnek: "Satır 1\r\nSatır2"
+                "Text": "Satır 1\r\nSatır 2",
+
+                // İmzalama cümlesi kutusunun sayfa genişliğine oranıdır.
+                // Örneğin, sayfa genişliği 1000 olan bir sayfa için 0.8 değeri 800 genişlik oluşturur.
+                "Width": 0.8,
+
+                // İmzalama cümlesi kutusunun sayfa yüksekliğine oranıdır.
+                // Örneğin, sayfa yüksekliği 1000 olan bir sayfa için 0.1 değeri 100 yükseklik oluşturur.
+                "Height": 0.1,
+
+                // İmzalama cümlesi kutusunun sayfanın solundan olan uzaklığıdır.
+                // Sayfa genişliği 1000 olan bir sayfa için 0.1 değeri 100 uzaklık oluşturur.
+                // Left ve Right aynı anda kullanılmamalıdır; sadece biri kullanılmalıdır.
+                "Left": 0.1,
+
+                // İmzalama cümlesi kutusunun sayfanın sağından olan uzaklığıdır.
+                // Left ve Right aynı anda kullanılmamalıdır; sadece biri kullanılmalıdır.
+                // Örneğin, sağa dayalı olarak kullanmak için bu alanı doldurabilirsiniz.
+                "Right": null,
+
+                // İmzalama cümlesi kutusunun sayfanın üstünden olan uzaklığıdır.
+                // Sayfa yüksekliği 1000 olan bir sayfa için 0.1 değeri 100 uzaklık oluşturur.
+                // Top ve Bottom aynı anda kullanılmamalıdır; sadece biri kullanılmalıdır.
+                "Top": 0.1,
+
+                // İmzalama cümlesi kutusunun sayfanın altından olan uzaklığıdır.
+                // Top ve Bottom aynı anda kullanılmamalıdır; sadece biri kullanılmalıdır.
+                "Bottom": null,
+
+                // İmzalama cümlesi kutusunun lokasyonu için hangi parametrelerin kullanılması gerektiğini belirtir.
+                // Örnekler: "left top", "right top"
+                "TransformOrigin": "left top"
+        }
+
+}
+
+```
+
+AddLayer Response (AddLayersCoreResult)
+
+```Json
+{
+   
+    // Üzerine layer eklenmiş dosya verisidir
+    "FileData": []
+
+}
+
+```
+
+
+### İmzalı Belgelerin Zenginleştirilmesi
+
+PrimeApi ile daha önceden CAdES ya da PAdES imza atılmış belgeleri imza tiplerini ESA tipine dönüştürebilirsiniz. Bu işlemi aşağıdaki metot ve parametlere ile yapalirsiniz
+Bu metot kullanılmadan önce tavsiye edilen işlem SignStepOneUploadFile metodu ile dosyanın sunucuya yüklenmesidir.
+
+UpgradeCades Request (UpgradePadesCoreRequest)
+
+```Json
+{
+   
+    // Her bir istek için tekil bir GUID değeri verilmelidir. Bu değer aynı e-imza işlemi ile ilgili olarak daha sonraki metodlarda kullanılır.
+    //Burada SignStepOneUploadFile isteği oluşturulmuş ise OperationId değeri SignStepOneUploadFile metotdan dönen operationId değeri olacaktır.
+    "OperationId": "5ee45c97-5e62-4394-9dc9-fa7b70443c86", 
+
+    // Guid.NewGuid().ToString().Replace("-", "").Substring(0, 21), formatında bir Guid
+    "RequestId": "d8aaba7f4928-44ee-827", 
+
+    // Dönen hata mesajlarının hangi dilde dönmesi gerektiğini belirtir, olası değerler en ve tr'dir.   
+    "DisplayLanguage": "en", 
+
+}
+
+```
+
+UpgradeCades Response (UpgradeCadesCoreResult)
+
+```Json
+{
+    // İşlemin başarıyla tamamlanıp tamamlanmadığını gösterir. 
+    "IsSuccess" : true, 
+}
+
+```
+
+
+UpgradePades Request (UpgradePadesCoreRequest)
+
+```Json
+{
+   
+    // Her bir istek için tekil bir GUID değeri verilmelidir. Bu değer aynı e-imza işlemi ile ilgili olarak daha sonraki metodlarda kullanılır.
+    //Burada SignStepOneUploadFile isteği oluşturulmuş ise OperationId değeri SignStepOneUploadFile metotdan dönen operationId değeri olacaktır.
+    "OperationId": "5ee45c97-5e62-4394-9dc9-fa7b70443c86", 
+
+    // Guid.NewGuid().ToString().Replace("-", "").Substring(0, 21), formatında bir Guid
+    "RequestId": "d8aaba7f4928-44ee-827", 
+
+    // Dönen hata mesajlarının hangi dilde dönmesi gerektiğini belirtir, olası değerler en ve tr'dir.   
+    "DisplayLanguage": "en", 
+
+}
+
+```
+
+UpgradePades Response (UpgradePadesCoreResult)
+
+```Json
+{
+    // İşlemin başarıyla tamamlanıp tamamlanmadığını gösterir. 
+    "IsSuccess" : true, 
+}
+
+```
+
+
+
+
+
+
 
