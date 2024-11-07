@@ -72,7 +72,7 @@ PrimeApi ile imzalama işlemine başlanacak ilk adımdır. Cades ya da Pades for
 
 CAdES Request (SignStepOneCadesCoreRequest)
 
-```json
+```javascript
 {
     /// Guid.NewGuid().ToString().Replace("-", "").Substring(0, 21), formatında bir Guid
     "RequestId": "d8aaba7f4928-44ee-827", 
