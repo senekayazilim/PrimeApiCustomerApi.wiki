@@ -74,7 +74,7 @@ CAdES Request (SignStepOneCadesCoreRequest)
 
 ```javascript
 {
-    /// Guid.NewGuid().ToString().Replace("-", "").Substring(0, 21), formatında bir Guid
+    // Guid.NewGuid().ToString().Replace("-", "").Substring(0, 21), formatında bir Guid
     "RequestId": "d8aaba7f4928-44ee-827", 
 
     // Dönen hata mesajlarının hangi dilde dönmesi gerektiğini belirtir, olası değerler en ve tr'dir.   
@@ -99,7 +99,7 @@ CAdES Request (SignStepOneCadesCoreRequest)
 ```
 CAdES Response (SignStepOneCadesCoreResult)
 
-```Json
+```javascript
 {
     // e-İmza aracına iletilecek, e-imza state'idir.
     "State" : "", 
@@ -114,7 +114,7 @@ CAdES Response (SignStepOneCadesCoreResult)
 
 PAdES Request (SignStepOnePadesCoreRequest)
 
-```Json
+```javascript
 {
     {
         // Son kullanıcı bilgisayarında bulunana e-İmza Aracı vasıtasıyla alınan, e-imza atarken kullanılacak sertifikadır
@@ -280,7 +280,7 @@ PAdES Request (SignStepOnePadesCoreRequest)
 
 PAdES Response (SignStepOnePadesCoreResult)
 
-```Json
+```javascript
 {
     // e-İmza aracına iletilecek, e-imza state'idir.
     "State" : "", 
@@ -314,7 +314,7 @@ PrimeApi ile sunucu katmanında imzalama için son adımdır. CAdES ve PAdES iç
 CAdES Request (SignStepThreeCadesCoreRequest)
 
 
-```Json
+```javascript
 {
     // e-İmza aracı tarafından imzalanmış veri
     "SignedData" : "", 
@@ -339,7 +339,7 @@ CAdES Request (SignStepThreeCadesCoreRequest)
 
 CAdES Result (SignStepThreeCadesCoreResult)
 
-```Json
+```javascript
 {
     // İşlemin başarıyla tamamlanıp tamamlanmadığını gösterir 
     "IsSuccess" : true, 
@@ -349,7 +349,7 @@ CAdES Result (SignStepThreeCadesCoreResult)
 
 PAdES Request (SignStepThreePadesCoreRequest)
 
-```Json
+```javascript
 {
     // e-İmza aracı tarafından imzalanmış veri
     "SignedData" : "", 
@@ -377,7 +377,7 @@ PAdES Request (SignStepThreePadesCoreRequest)
 
 PAdES Response (SignStepThreePadesCoreResult)
 
-```Json
+```javascript
 {
     // İşlemin başarıyla tamamlanıp tamamlanmadığını gösterir. 
     "IsSuccess" : true, 
@@ -392,7 +392,7 @@ PrimeApi ile TURKCELL, VODAFONE ve TURK TELEKOM operatörleri ile mobil imzalama
 
 CAdES Mobil Sign Request (SignStepOneCadesMobileCoreRequest)
 
-```Json
+```javascript
 {
     // Son kullanıcıya ait e-imza atarken kullanılacak sertifikadır
     "CerBytes" : "" ,
@@ -433,7 +433,7 @@ CAdES Mobil Sign Request (SignStepOneCadesMobileCoreRequest)
 
 CAdES Mobile Sign Response (SignStepOneCoreInternalForCadesMobileResult)
 
-```Json
+```javascript
 {
     // İşlemin başarıyla tamamlanıp tamamlanmadığını gösterir. 
     "IsSuccess" : true, 
@@ -443,7 +443,7 @@ CAdES Mobile Sign Response (SignStepOneCoreInternalForCadesMobileResult)
 
 PAdES Mobil Sign Request (SignStepOnePadesMobileCoreRequest)
 
-```Json
+```javascript
 {
     // Son kullanıcıya ait e-imza atarken kullanılacak sertifikadır
     "CerBytes" : "" ,
@@ -491,7 +491,7 @@ PAdES Mobil Sign Request (SignStepOnePadesMobileCoreRequest)
 
 PAdES Mobile Sign Response (SignStepOneCoreInternalForPadesMobileResult)
 
-```Json
+```javascript
 {
     // İşlemin başarıyla tamamlanıp tamamlanmadığını gösterir. 
     "IsSuccess" : true, 
@@ -505,7 +505,7 @@ PrimeApi ile imzalanmış dokumanları indirebilirsiniz. Bu işlemi yapacağın�
 
 Download File Request (DownloadSignedFileCoreRequest)
 
-```Json
+```javascript
 {
     // Her bir istek için tekil bir GUID değeri verilmelidir. Bu değer aynı e-imza işlemi ile ilgili olarak daha sonraki metodlarda kullanılır.
     "OperationId": "5ee45c97-5e62-4394-9dc9-fa7b70443c86", 
@@ -521,7 +521,7 @@ Download File Request (DownloadSignedFileCoreRequest)
 
 Download File Response (DownloadSignedFileCoreResult)
 
-```Json
+```javascript
 {
     // Her bir istek için tekil bir GUID değeri verilmelidir. Bu değer aynı e-imza işlemi ile ilgili olarak daha sonraki metodlarda kullanılır.
     "OperationId": "5ee45c97-5e62-4394-9dc9-fa7b70443c86", 
@@ -542,7 +542,7 @@ PrimeApi ile Word,Excel,PowerPoint ya da resim dosyalarınızı PDF formatına d
 
 ConvertToPdf Request (ConvertToPdfCore)
 
-```Json
+```javascript
 {
     // Her bir istek için tekil bir GUID değeri verilmelidir. Bu değer aynı e-imza işlemi ile ilgili olarak daha sonraki metodlarda kullanılır.
     "OperationId": "5ee45c97-5e62-4394-9dc9-fa7b70443c86", 
@@ -563,7 +563,7 @@ ConvertToPdf Request (ConvertToPdfCore)
 ```
 ConvertToPdf Response (ConvertToPdfCoreResult)
 
-```Json
+```javascript
 {
    
     // Dönüştürülen dosya verisidir
@@ -579,7 +579,7 @@ PrimeApi ile bir PDF dosyasına doğrulama cümlesi ve karekod basabilirsiniz. B
 
 AddLayer Request (AddLayersCoreRequest)
 
-```Json
+```javascript
 {
     // Her bir istek için tekil bir GUID değeri verilmelidir. Bu değer aynı e-imza işlemi ile ilgili olarak daha sonraki metodlarda kullanılır.
     "OperationId": "5ee45c97-5e62-4394-9dc9-fa7b70443c86", 
@@ -676,7 +676,7 @@ AddLayer Request (AddLayersCoreRequest)
 
 AddLayer Response (AddLayersCoreResult)
 
-```Json
+```javascript
 {
    
     // Üzerine layer eklenmiş dosya verisidir
@@ -694,7 +694,7 @@ Bu metot kullanılmadan önce tavsiye edilen işlem SignStepOneUploadFile metodu
 
 UpgradeCades Request (UpgradePadesCoreRequest)
 
-```Json
+```javascript
 {
    
     // Her bir istek için tekil bir GUID değeri verilmelidir. Bu değer aynı e-imza işlemi ile ilgili olarak daha sonraki metodlarda kullanılır.
@@ -713,7 +713,7 @@ UpgradeCades Request (UpgradePadesCoreRequest)
 
 UpgradeCades Response (UpgradeCadesCoreResult)
 
-```Json
+```javascript
 {
     // İşlemin başarıyla tamamlanıp tamamlanmadığını gösterir. 
     "IsSuccess" : true, 
@@ -724,7 +724,7 @@ UpgradeCades Response (UpgradeCadesCoreResult)
 
 UpgradePades Request (UpgradePadesCoreRequest)
 
-```Json
+```javascript
 {
    
     // Her bir istek için tekil bir GUID değeri verilmelidir. Bu değer aynı e-imza işlemi ile ilgili olarak daha sonraki metodlarda kullanılır.
@@ -743,7 +743,7 @@ UpgradePades Request (UpgradePadesCoreRequest)
 
 UpgradePades Response (UpgradePadesCoreResult)
 
-```Json
+```javascript
 {
     // İşlemin başarıyla tamamlanıp tamamlanmadığını gösterir. 
     "IsSuccess" : true, 
