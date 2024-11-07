@@ -364,6 +364,108 @@ PAdES Response (SignStepThreePadesCoreResult)
 
 ```
 
+### Moil İmza İşlemleri
+
+PrimeApi ile TURKCELL, VODAFONE ve TURK TELEKOM operatörleri ile mobil imzalama işlemi yapılabilmektedir. Bu işlemleri yapabilmek için kullanılacak metotlar ve metotlardaki parametreler aşağıdaki gibidir.
+
+
+CAdES Mobil Sign Request (SignStepOneCadesMobileCoreRequest)
+
+```Json
+{
+    // Son kullanıcıya ait e-imza atarken kullanılacak sertifikadır
+    "CerBytes" : "" ,
+
+    // İmzalanacak dosyadır
+    "FileData" : "" ,
+
+    // Dosya üzerinde kaçıncı imza olduğu bilgisidir. Dosya üzerinde hiç imza yok ise 0 değeri atanır.
+    "SignatureIndex" : ,
+
+    // Son kullanıcının geolocation bilgisidir. API bu alanı şimdilik kullanmamaktadır. Bu nedenle null olarak atanabilir.
+
+    "Coordinates": ,
+
+    // Her bir istek için tekil bir GUID değeri verilmelidir. Bu değer aynı e-imza işlemi ile ilgili olarak daha sonraki metodlarda kullanılır.
+    "OperationId": "5ee45c97-5e62-4394-9dc9-fa7b70443c86",
+
+    // İmza atarken kullanılacak mobil imzaya ait telefon numarasıdır. Örnek: 5446786666
+    "PhoneNumber" :"5331233212" ,
+
+    // İmza atarken kullanılacak mobil imzaya ait telefon numarasının bağlı olduğu operatördür. Örnek: TURKCELL, VODAFONE, AVEA
+    "Operator" : "",
+
+    // İmza atarken kullanıcıya gösterilecek mesaj
+    "UserPrompt" : "",
+
+    // Mobil imza sahibi kişinin TC'si verilmesi durumunda, mobil imza sertifikası içindeki TC ile kontrol yapılır. (Opsiyonel)
+    "CitizenshipNo" : ""
+
+}
+
+```
+
+CAdES Mobile Sign Response (SignStepOneCoreInternalForCadesMobileResult)
+
+```Json
+{
+    // İşlemin başarıyla tamamlanıp tamamlanmadığını gösterir. 
+    "IsSuccess" : true, 
+}
+
+```
+
+PAdES Mobil Sign Request (SignStepOnePadesMobileCoreRequest)
+
+```Json
+{
+    // Son kullanıcıya ait e-imza atarken kullanılacak sertifikadır
+    "CerBytes" : "" ,
+
+    // İmzalanacak dosyadır
+    "FileData" : "" ,
+
+    // Dosya üzerinde kaçıncı imza olduğu bilgisidir. Dosya üzerinde hiç imza yok ise 0 değeri atanır.
+    "SignatureIndex" : ,
+
+    // Son kullanıcının geolocation bilgisidir. API bu alanı şimdilik kullanmamaktadır. Bu nedenle null olarak atanabilir.
+
+    "Coordinates": ,
+
+    // Her bir istek için tekil bir GUID değeri verilmelidir. Bu değer aynı e-imza işlemi ile ilgili olarak daha sonraki metodlarda kullanılır.
+    "OperationId": "5ee45c97-5e62-4394-9dc9-fa7b70443c86",
+
+    // İmza atarken kullanılacak mobil imzaya ait telefon numarasıdır. Örnek: 5446786666
+    "PhoneNumber" :"5331233212" ,
+
+    // İmza atarken kullanılacak mobil imzaya ait telefon numarasının bağlı olduğu operatördür. Örnek: TURKCELL, VODAFONE, AVEA
+    "Operator" : "",
+
+    // İmza atarken kullanıcıya gösterilecek mesaj
+    "UserPrompt" : "",
+
+    // Mobil imza sahibi kişinin TC'si verilmesi durumunda, mobil imza sertifikası içindeki TC ile kontrol yapılır. (Opsiyonel)
+    "CitizenshipNo" : "",
+
+    // İmzalanacak doküman üzerinde eklenecek cümleyle ilgili bilgileri içerir
+    "VerificationInfo" : [],
+
+    //İmzalanacak doküman üzerinde eklenecek QRCode ilgili bilgileri içerir
+    "QrCodeInfo" : [],
+
+}
+
+```
+
+PAdES Mobile Sign Response (SignStepOneCoreInternalForPadesMobileResult)
+
+```Json
+{
+    // İşlemin başarıyla tamamlanıp tamamlanmadığını gösterir. 
+    "IsSuccess" : true, 
+}
+
+```
 
 
 
