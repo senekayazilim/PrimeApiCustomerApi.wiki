@@ -1,6 +1,6 @@
 # ONAYLARIM PrimeApi Entegrasyon Dokümantasyonu - Sunucu Katmanı
 
-Bu dokümanda PrimeApi ile entegre olarak web uygulamanıza e-imza atma özelliğinin eklenmesi için gerekli adımlar anlatılır. İstek gönderilecek endpoint adresi ve kullanılması gereken ApiKey bilgisi firma tarafından iletilecektir.
+`Bu dokümanda PrimeApi ile entegre olarak web uygulamanıza e-imza atma özelliğinin eklenmesi için gerekli adımlar anlatılır. İstek gönderilecek endpoint adresi ve kullanılması gereken ApiKey bilgisi firma tarafından iletilecektir.`
 
 <!-- ### Bilgisayarda Onaylarım e-İmza aracı kontrolü
 
@@ -72,7 +72,7 @@ PrimeApi ile imzalama işlemine başlanacak ilk adımdır. Cades ya da Pades for
 
 CAdES Request (SignStepOneCadesCoreRequest)
 
-```Json
+```json
 {
     /// Guid.NewGuid().ToString().Replace("-", "").Substring(0, 21), formatında bir Guid
     "RequestId": "d8aaba7f4928-44ee-827", 
