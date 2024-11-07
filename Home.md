@@ -75,25 +75,25 @@ CAdES Request (SignStepOneCadesCoreRequest)
 ```Json
 {
     // Guid.NewGuid().ToString().Replace("-", "").Substring(0, 21), formatında bir Guid
-    "requestId": "d8aaba7f4928-44ee-827", 
+    "RequestId": "d8aaba7f4928-44ee-827", 
 
     // Dönen hata mesajlarının hangi dilde dönmesi gerektiğini belirtir, olası değerler en ve tr'dir.   
-    "displayLanguage": "en", 
+    "DisplayLanguage": "en", 
 
     // Son kullanıcı bilgisayarında bulunana e-İmza Aracı vasıtasıyla alınan, e-imza atarken kullanılacak sertifikadır
     "cerBytes": "", 
 
     // İmzalanacak dosyadır
-    "fileData": "", 
+    "FileData": "", 
 
     // Dosya üzerinde kaçıncı imza olduğu bilgisidir. Dosya üzerinde hiç imza yok ise 0 değeri atanır.
-    "signatureIndex": 0, 
+    "SignatureIndex": 0, 
 
     // Son kullanıcının geolocation bilgisidir. API bu alanı şimdilik kullanmamaktadır. Bu nedenle null olarak atanabilir.
-    "coordinates": null, 
+    "Coordinates": null, 
 
     // Her bir istek için tekil bir GUID değeri verilmelidir. Bu değer aynı e-imza işlemi ile ilgili olarak daha sonraki metodlarda kullanılır.
-    "operationId": "5ee45c97-5e62-4394-9dc9-fa7b70443c86", 
+    "OperationId": "5ee45c97-5e62-4394-9dc9-fa7b70443c86", 
    
 }
 ```
@@ -125,6 +125,12 @@ PAdES Request (SignStepOnePadesCoreRequest)
 
         // Son kullanıcının geolocation bilgisidir. API bu alanı şimdilik kullanmamaktadır. Bu nedenle null olarak atanabilir.
         "Coordinates": "",
+
+        // Dönen hata mesajlarının hangi dilde dönmesi gerektiğini belirtir, olası değerler en ve tr'dir.   
+        "DisplayLanguage": "en", 
+
+        // Guid.NewGuid().ToString().Replace("-", "").Substring(0, 21), formatında bir Guid
+        "EequestId": "d8aaba7f4928-44ee-827", 
 
         // Her bir istek için tekil bir GUID değeri verilmelidir. Bu değer aynı e-imza işlemi ile ilgili olarak daha sonraki metodlarda kullanılır.
         "OperationId": "123e4567-e89b-12d3-a456-426614174000",
@@ -313,11 +319,17 @@ CAdES Request (SignStepThreeCadesCoreRequest)
     //Mevcut e-imza işlemine ait ID değeridir. e-İmza aracına iletilir.
     "KeyAdı" : "",
 
+    // Guid.NewGuid().ToString().Replace("-", "").Substring(0, 21), formatında bir Guid
+    "requestId": "d8aaba7f4928-44ee-827", 
+
     //Mevcut e-imza işlemine ait KeySecret değeridir. e-İmza aracına iletilir.
     "KeySecret":"",
 
     // Her bir istek için tekil bir GUID değeri verilmelidir. Bu değer aynı e-imza işlemi ile ilgili olarak daha sonraki metodlarda kullanılır.
-    "OperationId": "5ee45c97-5e62-4394-9dc9-fa7b70443c86"
+    "OperationId": "5ee45c97-5e62-4394-9dc9-fa7b70443c86",
+
+    // Dönen hata mesajlarının hangi dilde dönmesi gerektiğini belirtir, olası değerler en ve tr'dir.   
+    "DisplayLanguage": "en", 
 }
 
 ```
@@ -342,6 +354,9 @@ PAdES Request (SignStepThreePadesCoreRequest)
     //Mevcut e-imza işlemine ait ID değeridir. e-İmza aracına iletilir.
     "KeyAdı" : "",
 
+    // Guid.NewGuid().ToString().Replace("-", "").Substring(0, 21), formatında bir Guid
+    "RequestId": "d8aaba7f4928-44ee-827", 
+
     //Mevcut e-imza işlemine ait KeySecret değeridir. e-İmza aracına iletilir.
     "KeySecret":"",
 
@@ -349,7 +364,10 @@ PAdES Request (SignStepThreePadesCoreRequest)
     "OperationId": "5ee45c97-5e62-4394-9dc9-fa7b70443c86",
 
     // İmza işlemi sonrası imzanın LTV'ye upgrade edilip edilmeyeceğini belirler. Belgede N imza olacaksa, 1, 2, 3 ... , N-1 inci imzalar için True, sadece son imza için False gönderilmelidir.
-    "DontUpgradeToLtv":true,
+    "DontUpgradeToLtv": true,
+
+    // Dönen hata mesajlarının hangi dilde dönmesi gerektiğini belirtir, olası değerler en ve tr'dir.   
+    "DisplayLanguage": "en", 
 }
 
 ```
@@ -379,11 +397,16 @@ CAdES Mobil Sign Request (SignStepOneCadesMobileCoreRequest)
     // İmzalanacak dosyadır
     "FileData" : "" ,
 
+    // Guid.NewGuid().ToString().Replace("-", "").Substring(0, 21), formatında bir Guid
+    "RequestId": "d8aaba7f4928-44ee-827", 
+
+    // Dönen hata mesajlarının hangi dilde dönmesi gerektiğini belirtir, olası değerler en ve tr'dir.   
+    "DisplayLanguage": "en", 
+
     // Dosya üzerinde kaçıncı imza olduğu bilgisidir. Dosya üzerinde hiç imza yok ise 0 değeri atanır.
     "SignatureIndex" : ,
 
     // Son kullanıcının geolocation bilgisidir. API bu alanı şimdilik kullanmamaktadır. Bu nedenle null olarak atanabilir.
-
     "Coordinates": ,
 
     // Her bir istek için tekil bir GUID değeri verilmelidir. Bu değer aynı e-imza işlemi ile ilgili olarak daha sonraki metodlarda kullanılır.
@@ -424,6 +447,12 @@ PAdES Mobil Sign Request (SignStepOnePadesMobileCoreRequest)
 
     // İmzalanacak dosyadır
     "FileData" : "" ,
+
+    // Guid.NewGuid().ToString().Replace("-", "").Substring(0, 21), formatında bir Guid
+    "RequestId": "d8aaba7f4928-44ee-827", 
+
+    // Dönen hata mesajlarının hangi dilde dönmesi gerektiğini belirtir, olası değerler en ve tr'dir.   
+    "DisplayLanguage": "en", 
 
     // Dosya üzerinde kaçıncı imza olduğu bilgisidir. Dosya üzerinde hiç imza yok ise 0 değeri atanır.
     "SignatureIndex" : ,
@@ -467,5 +496,77 @@ PAdES Mobile Sign Response (SignStepOneCoreInternalForPadesMobileResult)
 
 ```
 
+### İmzalı Dokumanların İndirilmesi
 
+İmzalama işlemleri tamamlandığında imzalanmış dokumanları indirmeniz gerekmektedir. Bu işlemi yapacağınız metot ve parametreler aşağıdaki gibidir.
+
+Download File Request (DownloadSignedFileCoreRequest)
+
+```Json
+{
+    // Her bir istek için tekil bir GUID değeri verilmelidir. Bu değer aynı e-imza işlemi ile ilgili olarak daha sonraki metodlarda kullanılır.
+    "OperationId": "5ee45c97-5e62-4394-9dc9-fa7b70443c86", 
+
+    // Guid.NewGuid().ToString().Replace("-", "").Substring(0, 21), formatında bir Guid
+    "RequestId": "d8aaba7f4928-44ee-827", 
+
+    // Dönen hata mesajlarının hangi dilde dönmesi gerektiğini belirtir, olası değerler en ve tr'dir.   
+    "DisplayLanguage": "en", 
+}
+
+```
+
+Download File Response (DownloadSignedFileCoreResult)
+
+```Json
+{
+    // Her bir istek için tekil bir GUID değeri verilmelidir. Bu değer aynı e-imza işlemi ile ilgili olarak daha sonraki metodlarda kullanılır.
+    "OperationId": "5ee45c97-5e62-4394-9dc9-fa7b70443c86", 
+
+    // Dosya verisidir.
+    "FileData": [], 
+
+    // Dosyanın adıdır.  
+    "FileName": "", 
+}
+
+```
+
+### PDF'e Dönüştürme
+
+PrimeApi ile Word,Excel,PowerPoint ya da resim dosyalarınızı PDF formatına dönüştürebilirsiniz. Bu işlemi yapabilmek için aşağıdaki metodu ve parametler aşağıdaki gibidir.
+
+
+ConvertToPdf Request (ConvertToPdfCore)
+
+```Json
+{
+    // Her bir istek için tekil bir GUID değeri verilmelidir. Bu değer aynı e-imza işlemi ile ilgili olarak daha sonraki metodlarda kullanılır.
+    "OperationId": "5ee45c97-5e62-4394-9dc9-fa7b70443c86", 
+
+    // Guid.NewGuid().ToString().Replace("-", "").Substring(0, 21), formatında bir Guid
+    "RequestId": "d8aaba7f4928-44ee-827", 
+
+    // Dönen hata mesajlarının hangi dilde dönmesi gerektiğini belirtir, olası değerler en ve tr'dir.   
+    "DisplayLanguage": "en", 
+
+    // Dönüştürülecek dosya verisidir
+    "FileData": [], 
+
+    // Dönüştürülecek dosya adıdır 
+    "FileName": "", 
+}
+
+```
+ConvertToPdf Response (ConvertToPdfCoreResult)
+
+```Json
+{
+   
+    // Dönüştürülen dosya verisidir
+    "FileData": []
+    
+}
+
+```
 
