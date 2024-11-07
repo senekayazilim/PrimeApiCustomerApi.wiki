@@ -223,7 +223,7 @@ PAdES Request (SignStepOnePadesCoreRequest)
                     "Left": 0.1,
 
                     // İmzanın sayfanın sağından olan uzaklığıdır. Left ve Right aynı anda kullanılmamalıdır.
-                        // Örneğin, sağa dayalı olarak kullanmak için bu alanı doldurabilirsiniz.
+                    // Örneğin, sağa dayalı olarak kullanmak için bu alanı doldurabilirsiniz.
                     "Right": null,
 
                     // İmzanın sayfanın üstünden olan uzaklığıdır. Top ve Bottom aynı anda kullanılmamalıdır.
@@ -246,7 +246,7 @@ PAdES Request (SignStepOnePadesCoreRequest)
                     // İmza görseli içerisinde yazılacak ifadelerdir.
                     "Lines": {
 
-                     // Satır içerisinde yazacak ifadedir
+                    // Satır içerisinde yazacak ifadedir
                     "Text": "Örnek İfade",
 
                     // Satırın sol marjinidir (piksel olarak)
